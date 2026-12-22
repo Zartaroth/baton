@@ -1,5 +1,7 @@
 # Baton
 
+[Read in English](README.en.md)
+
 [![pruebas](https://github.com/Zartaroth/baton/actions/workflows/pruebas.yml/badge.svg)](https://github.com/Zartaroth/baton/actions/workflows/pruebas.yml)
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
 [![Estado: experimental](https://img.shields.io/badge/estado-experimental-orange.svg)](#estado)
